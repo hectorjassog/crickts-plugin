@@ -1,7 +1,7 @@
 {
   "name": "crickts",
-  "version": "1.0.0",
-  "description": "Audit landing pages, check draft copy, plan customer acquisition and interpret aggregate conversion metrics.",
+  "version": "1.0.1",
+  "description": "Anthropic’s Claude AI writes plans and ad drafts from authorized public site content. / Claude de Anthropic redacta planes y anuncios con contenido público autorizado.",
   "author": {
     "name": "Crickts"
   },
