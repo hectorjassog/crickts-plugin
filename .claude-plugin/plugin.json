@@ -1,0 +1,14 @@
+{
+  "name": "crickts",
+  "version": "1.0.0",
+  "description": "Audit landing pages, check draft copy, plan customer acquisition and interpret aggregate conversion metrics.",
+  "author": {
+    "name": "Crickts"
+  },
+  "homepage": "https://crickts.com",
+  "icon": "./icon.png",
+  "documentationUrl": "https://crickts.com/agents.html",
+  "supportUrl": "https://crickts.com/agents.html",
+  "privacyPolicyUrl": "https://crickts.com/privacidad",
+  "termsOfServiceUrl": "https://crickts.com/terminos"
+}
