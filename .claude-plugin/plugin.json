@@ -1,7 +1,7 @@
 {
   "name": "crickts",
-  "version": "1.0.1",
-  "description": "Anthropic’s Claude AI writes plans and ad drafts from authorized public site content. / Claude de Anthropic redacta planes y anuncios con contenido público autorizado.",
+  "version": "1.1.0",
+  "description": "Plan your first ten customers and export campaign drafts. Anthropic’s Claude AI writes plans and ads from authorized public websites.",
   "author": {
     "name": "Crickts"
   },

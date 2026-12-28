@@ -2,7 +2,7 @@
   "mcpServers": {
     "crickts": {
       "type": "http",
-      "url": "https://crickts.com/mcp"
+      "url": "https://crickts.com/mcp/1.1"
     }
   }
 }

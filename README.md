@@ -19,3 +19,9 @@ La revisión de la página, la validación de la extensión de los textos y el c
 Prueba «Tengo 1,000 impresiones, 50 clics únicos, 5 conversiones y gasté 100 USD. ¿Cuánto costó cada conversión?».
 
 [Privacy / Privacidad](https://crickts.com/privacidad) · [Terms / Términos](https://crickts.com/terminos) · [Support / Ayuda](https://crickts.com/agents.html)
+
+## 1.1 · First customers / Primeros clientes
+
+Try “Plan my first ten customers before launch, with zero spend.” Or “Planea mis primeros diez clientes sin gastar en anuncios.” You can use a public product brief without a website. Plans, cost limits and weekly reviews use rules on the fields you approve. Export drafts only after reviewing the destination. The host can propose local code changes and save an experiment journal with your permission.
+
+Sin sitio puedes usar una ficha pública del producto. Los cálculos, el plan semanal y las revisiones usan reglas sobre los datos que autorizas. Revisa el destino al exportar borradores. Con tu permiso, el agente puede proponer cambios locales y guardar un historial. No hay envío de mensajes ni publicación automática.
